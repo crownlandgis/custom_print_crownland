@@ -43,6 +43,7 @@ function addDownload(name, blob, label = name) {
   const url = URL.createObjectURL(blob); state.urls.push(url);
   const link = document.createElement("a"); link.href = url; link.download = name;
   link.textContent = label; link.className = "download"; $("download-links").append(link);
+  link.target = "_blank";
 }
 
 async function initialize() {
