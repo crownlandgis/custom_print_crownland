@@ -1,6 +1,6 @@
 # Print EP and lot boundary
 
-A static frontend for the ArcGIS Online Experience Builder Embed widget for print cadastral lot boundaries using Enclosre permit boundary
+A static frontend for the ArcGIS Online Experience Builder Embed widget for printing cadastral lot boundaries using Enclosre permit boundary
 
 
 ## User flow
